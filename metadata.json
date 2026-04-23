@@ -1,0 +1,6 @@
+{
+  "name": "Alan Becker Voice Portal",
+  "description": "A streamlined workspace for voice actors to submit recordings and videos for Alan Becker-themed animation projects, featuring AI-powered sound checks.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["AI-powered audio analysis", "Secure file submission", "Character selection dashboard"]
+}
